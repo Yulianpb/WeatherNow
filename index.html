@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WeatherNow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>WeatherNow</h1>
+
+        <div class="search-box">
+            <input id="cityInput" type="text" placeholder="Escribe una ciudad...">
+            <button id="searchBtn">Buscar</button>
+        </div>
+
+        <div id="weatherBox" class="hidden">
+            <h2 id="cityName"></h2>
+            <img id="weatherIcon" />
+            <p id="temperature"></p>
+            <p id="description"></p>
+            <p id="humidity"></p>
+        </div>
+
+        <p id="errorMsg" class="error hidden">Ciudad no encontrada</p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
